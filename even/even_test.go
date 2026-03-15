@@ -23,3 +23,4 @@ func TestIsEven(t *testing.T) {
 		t.Error("Ожидалось false для -7, но получено true")
 	}
 }
+
